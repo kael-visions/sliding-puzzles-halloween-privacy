@@ -1,6 +1,6 @@
 # Sliding Puzzles: Halloween – Privacy Policy
 
-Official Privacy Policy for the **Sliding Puzzles: Halloween** mobile game by Kael Visions.
+Official Privacy Policy for the **Sliding Puzzles: Halloween** mobile game by Jordan Barrington (Kael Visions).
 
 - **Last updated:** December 2026
 - **Contact:** kael.visions@gmail.com
